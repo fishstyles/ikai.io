@@ -1,0 +1,54 @@
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    margin: 0;
+
+}
+
+#สุดโหดตบปิงๆ{
+    background-image: url('https://cdn.britannica.com/18/137318-050-29F7072E/rooster-Rhode-Island-Red-roosters-chicken-domestication.jpg');
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+
+
+#chickenikai001{
+    width: clamp(1rem, 15vw , 30rem);
+    height: clamp(1rem, 15vh , 30rem);
+    font-size: clamp(0.05rem, 4vw, 10rem);
+    background-image: linear-gradient(to right top, rgb(44, 83, 255), rgb(94, 169, 255));
+    box-shadow: 0px 0px 15px rgb(0, 5, 54);
+    color: rgb(255, 255, 255);
+    text-shadow: 0px 2px 4px rgb(0, 40, 219);
+    border: 0.15em solid white;
+    border-radius: 22.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.5s;
+    font-weight: 600;
+}
+
+
+#chickenikai001:hover{
+    scale: 1.1;
+    transition: 0.5s;
+    color: rgb(153, 169, 255);
+    border-color: rgb(171, 217, 255);
+}
+
+
+#chickenikai001:active{
+    color: rgb(107, 109, 255);
+    scale: 0.9;
+}
